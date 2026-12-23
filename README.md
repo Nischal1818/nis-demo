@@ -1,4 +1,4 @@
 # nis-demo
 this is my first repository
 <br>
-Author - Nischal
+Author - Nischal valahatti NG
